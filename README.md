@@ -8,4 +8,16 @@
   Run `npm i` to install the dependencies.
 
   Run `npm run dev` to start the development server.
-  
+
+  ## tài khoản mật khẩu cho từng người dùng
+  **admin***
+  tk: admin@gmail.com 
+  mk: 123
+
+  **giáo viên***
+  tk: gv@gmail.com
+  mk: 123
+
+  **học viên***
+  tk: hv@gmail.com
+  mk: 123
