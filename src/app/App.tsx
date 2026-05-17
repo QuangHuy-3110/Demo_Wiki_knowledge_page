@@ -125,7 +125,7 @@ function AppContent() {
   const { currentUser } = useAppContext();
   
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Demo_Wiki_knowledge_page/">
       <Routes>
         {/* Public Routes */}
         <Route path="/login" element={<AuthPage />} />
